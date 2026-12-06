@@ -74,6 +74,11 @@ Expanded my Active Directory Identity Lifecycle Lab by completing simulated help
 - Configured the account to require a password change at first login.
 - Added manager and job title information.
 - Documented account creation in a change log.
+# Sarah Mitchell – Ticket-Based Identity Lifecycle Practice
+
+![Sarah created in the HR OU](01-sarah-joiner.png)
+![Sarah is a member of HR-Team](02-sarah-member-of.png)
+![Sarah's description shows joiner ticket 002](03-sarah-description-joiner-ticket-002.png)
 
 **Mover – HD-1002**
 - Transferred an employee from HR to Sales.
@@ -82,12 +87,21 @@ Expanded my Active Directory Identity Lifecycle Lab by completing simulated help
 - Added new department group membership.
 - Verified updated group membership and account status.
 
+![Sarah transferred to the Sales OU](04-sarah-moved-to-sales-ou.png)
+![Sarah is a member of Sales-Team](05-sarah-member-of-sales-team.png)
+![Sarah's manager and title updated](06-sarah-manager-title-updated.png)
+
 **Leaver – HD-1003**
 - Disabled the employee's Active Directory account.
 - Removed department security group membership.
 - Moved the account into the Disabled Users OU.
 - Updated the account description with departure information.
 - Documented the changes and intended account deletion date.
+
+![Sarah moved to Disabled Users OU](07-sarah-moved-to-disabled-users.png)
+![Sarah's Sales-Team membership removed](08-sarah-sales-group-removed.png)
+![Sarah's description shows leaver ticket 003](09-sarah-description-leaver-ticket-003.png)
+![Sarah's account is disabled](10-sarah-account-disabled.png)
 
 ### Additional IAM Concepts Practiced
 
