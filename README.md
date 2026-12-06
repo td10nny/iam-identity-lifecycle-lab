@@ -61,7 +61,45 @@ I want to work in identity and access management. This project shows the three s
 - A leaver takes four steps in a set order: disable, remove access, move, and document. Skipping one leaves a gap.
 - A log makes changes easy to check later. 
 
-## Next
 
-I want to try the same three steps with PowerShell, using a spreadsheet of fake employees, so I'm not clicking through each change by hand.
+## Ticket-Based Identity Lifecycle Practice
 
+Expanded my Active Directory Identity Lifecycle Lab by completing simulated help desk tickets for employee onboarding, department transfers, and departures.
+
+### Scenarios Completed
+
+**Joiner – HD-1001**
+- Created a new Active Directory user account.
+- Assigned the user to the appropriate OU and security group.
+- Configured the account to require a password change at first login.
+- Added manager and job title information.
+- Documented account creation in a change log.
+
+**Mover – HD-1002**
+- Transferred an employee from HR to Sales.
+- Updated department, job title, and manager information.
+- Removed old department group membership.
+- Added new department group membership.
+- Verified updated group membership and account status.
+
+**Leaver – HD-1003**
+- Disabled the employee's Active Directory account.
+- Removed department security group membership.
+- Moved the account into the Disabled Users OU.
+- Updated the account description with departure information.
+- Documented the changes and intended account deletion date.
+
+### Additional IAM Concepts Practiced
+
+- Organizational Units versus security groups
+- Group-based access management
+- Least privilege
+- Access reviews and recertification
+- Access approval and resource ownership
+- Separation of duties
+- Account lifecycle documentation
+
+### Documentation
+
+- Recorded simulated ticket activity and account changes in an Excel change log.
+- Captured screenshots documenting account creation, department transfers, group membership changes, and account deactivation.
