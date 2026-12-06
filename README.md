@@ -1,1 +1,61 @@
-# iam-identity-lifecycle-lab
+Identity Lifecycle Home Lab: Joiner, Mover, Leaver in Active Directory
+Home lab project by Tenzin Do. December 2026. All names and data are made up.
+Goal
+I want to work in identity and access management. This project shows the three stages every account goes through: a new hire joins, an employee moves to a new job, and an employee leaves. I built a small company on my own computer and took one fake employee through all three.
+Setup
+• VirtualBox on my Windows PC
+• One virtual machine named DC01, running Windows Server 2025 Standard Evaluation (Desktop Experience), with 4 GB of memory, 2 processors, and a 50 GB disk
+• Active Directory Domain Services, with a new domain called corp.lab
+• Four organizational units: Sales, HR, IT, and Disabled Users
+• Three security groups: Sales-Team, HR-Team, and IT-Team
+What I did
+Joiner. I created Sam Sample (ssample) in the Sales unit, set a temporary password that must change at first login, and added Sam to Sales-Team. I wrote the date and ticket number in the account description.
+[Screenshots: 01-ssample-created-in-sales-ou, 02-ssample-member-of-sales-team, 03-ssample-description-joiner-ticket-001]
+Mover. Sam moved from Sales to HR. I moved the account to the HR unit, removed Sam from Sales-Team, added Sam to HR-Team, and updated the description.
+[Screenshots: 04-ssample-moved-to-hr-ou, 05-ssample-member-of-hr-team]
+Leaver. Sam resigned. I took a snapshot first, then disabled the account, removed the group membership, and moved the account to Disabled Users. The description says when it was disabled and that it should be deleted after 30 days.
+[Screenshots: 06-ssample-disabled, 07-ssample-groups-removed, 08-ssample-in-disabled-users]
+Change log
+Date
+Ticket
+Person
+Action
+From
+To
+Reason
+12/05/2026
+1
+Sam Sample (ssample)
+Joiner
+n/a
+Sales OU, Sales-Team
+New hire
+12/05/2026
+2
+Sam Sample (ssample)
+Mover
+Sales
+HR OU, HR-Team
+Reassigned
+12/05/2026
+3
+Sam Sample (ssample)
+Leaver
+HR
+Disabled Users
+Resigned
+Rules I followed
+• Access comes from group membership, not from permissions given to one person.
+• Every change gets a date, a ticket number, and a reason, in both the account description and the log.
+• Accounts are disabled first and deleted later, so files can be recovered if someone needs them.
+• On a move, old access comes off when new access goes on.
+• I took a snapshot before each risky step so I could go back.
+Problems I hit and how I fixed them
+• VMware download blocked. The download page asked for a trade-compliance screening, so I switched to VirtualBox, which needs no account.
+• Installer came back after setup. The virtual machine booted from the install disc again. I removed the disc from the virtual drive.
+• Login failed after promoting the server. I was typing the Directory Services Restore Mode password. The login uses the Administrator password I made during the Windows install.
+What I learned
+• A leaver takes four steps in a set order: disable, remove access, move, and document. Skipping one leaves a gap.
+• A log makes changes easy to check later. [Add one thing in your own words.]
+Next
+I want to try the same three steps with PowerShell, using a spreadsheet of fake employees, so I'm not clicking through each change by hand.
