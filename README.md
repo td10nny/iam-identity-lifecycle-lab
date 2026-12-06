@@ -1,6 +1,6 @@
 # Identity Lifecycle Home Lab: Joiner, Mover, Leaver in Active Directory
 
-Home lab project by Tenzin Do. December 2026. All names and data are made up.
+Home lab project. December 2026. All names and data are made up.
 
 ## Goal
 
@@ -53,7 +53,7 @@ I want to work in identity and access management. This project shows the three s
 ## What I learned
 
 - A leaver takes four steps in a set order: disable, remove access, move, and document. Skipping one leaves a gap.
-- A log makes changes easy to check later. \[Add one thing in your own words.\]
+- A log makes changes easy to check later. 
 
 ## Next
 
