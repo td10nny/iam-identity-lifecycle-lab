@@ -69,7 +69,7 @@ Unlike the first exercise, Sarah's practice also included updating her reporting
 
 ### Scenarios Completed
 
-**Joiner – HD-1001**
+**Joiner – Ticket 001**
 - Created a new Active Directory user account.
 - Assigned the user to the appropriate OU and security group.
 - Configured the account to require a password change at first login.
@@ -81,7 +81,7 @@ Unlike the first exercise, Sarah's practice also included updating her reporting
 ![Sarah is a member of HR-Team](02-smitchell-member-of-HR.png)
 ![Sarah's manager and organization details](03-smitchell-organization.png)
 
-**Mover – HD-1002**
+**Mover – Ticker 002**
 - Transferred an employee from HR to Sales.
 - Updated department, job title, and manager information.
 - Removed old department group membership.
@@ -90,7 +90,7 @@ Unlike the first exercise, Sarah's practice also included updating her reporting
 
 ![Sarah moved to the Sales OU](04-smitchell-move-to-sales-ou.png)
 
-**Leaver – HD-1003**
+**Leaver – Ticket 003**
 - Disabled the employee's Active Directory account.
 - Removed department security group membership.
 - Moved the account into the Disabled Users OU.
