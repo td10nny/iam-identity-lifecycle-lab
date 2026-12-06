@@ -63,8 +63,9 @@ I want to work in identity and access management. This project shows the three s
 
 
 ## Ticket-Based Identity Lifecycle Practice
+This exercise builds on the original Sam Sample lifecycle practice by using three simulated help desk tickets to process a second employee through onboarding, a department transfer, and departure.
 
-Expanded my Active Directory Identity Lifecycle Lab by completing simulated help desk tickets for employee onboarding, department transfers, and departures.
+Unlike the first exercise, Sarah's practice also included updating her reporting manager and job title during the transfer, tracking each request by ticket number, and verifying the account's status and group membership after each change.
 
 ### Scenarios Completed
 
