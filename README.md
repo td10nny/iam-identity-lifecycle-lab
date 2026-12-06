@@ -18,15 +18,21 @@ I want to work in identity and access management. This project shows the three s
 
 **Joiner.** I created Sam Sample (ssample) in the Sales unit, set a temporary password that must change at first login, and added Sam to Sales-Team. I wrote the date and ticket number in the account description.
 
-&#91;Screenshots: 01-ssample-created-in-sales-ou, 02-ssample-member-of-sales-team, 03-ssample-description-joiner-ticket-001\]
+![Sam created in the Sales OU](01-ssample-created.png)
+![Sam is a member of Sales-Team](02-ssample-member-of.png)
+![Description shows joiner ticket 001](03-ssample-description-joiner-ticket-001.png)
+![Sales-Team members](03b-sales-team-members.png)
 
 **Mover.** Sam moved from Sales to HR. I moved the account to the HR unit, removed Sam from Sales-Team, added Sam to HR-Team, and updated the description.
 
-&#91;Screenshots: 04-ssample-moved-to-hr-ou, 05-ssample-member-of-hr-team\]
+![Sam moved to the HR OU](04-ssample-moved-to-hr-ou.png)
+![Sam is a member of HR-Team](05-ssample-member-of-hr-team.png)
 
 **Leaver.** Sam resigned. I took a snapshot first, then disabled the account, removed the group membership, and moved the account to Disabled Users. The description says when it was disabled and that it should be deleted after 30 days.
 
-&#91;Screenshots: 06-ssample-disabled, 07-ssample-groups-removed, 08-ssample-in-disabled-users\]
+![Account disabled](06-ssample-disabled.png)
+![Groups removed](07-ssample-groups-removed.png)
+![Sam in Disabled Users](08-ssample-in-disabled-users.png)
 
 ## Change log
 
