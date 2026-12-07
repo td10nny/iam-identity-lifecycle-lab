@@ -96,9 +96,9 @@ This exercise repeats the lifecycle with a second made-up employee, Sarah Mitche
 
 | Date | Ticket | Person | Action | From | To | Reason |
 | --- | --- | --- | --- | --- | --- | --- |
-| [date you did it] | HD-1001 | Sarah Mitchell (smitchell) | Joiner | n/a | HR OU, HR-Team | Hired |
-| [date you did it] | HD-1002 | Sarah Mitchell (smitchell) | Mover | HR | Sales OU, Sales-Team | Reassigned |
-| [date you did it] | HD-1003 | Sarah Mitchell (smitchell) | Leaver | Sales | Disabled Users | Resigned |
+| 12/05/2026 | HD-1001 | Sarah Mitchell (smitchell) | Joiner | n/a | HR OU, HR-Team | Hired |
+| 12/05/2026 | HD-1002 | Sarah Mitchell (smitchell) | Mover | HR | Sales OU, Sales-Team | Reassigned |
+| 12/05/2026 | HD-1003 | Sarah Mitchell (smitchell) | Leaver | Sales | Disabled Users | Resigned |
 
 ### Concepts I worked with
 - Organizational units versus security groups
