@@ -61,55 +61,42 @@ I want to work in identity and access management. This project shows the three s
 - A leaver takes four steps in a set order: disable, remove access, move, and document. Skipping one leaves a gap.
 - A log makes changes easy to check later. 
 
+## Exercise 2: Ticket-Based Practice (Sarah Mitchell)
 
-## Ticket-Based Identity Lifecycle Practice
-This exercise builds on the original Sam Sample lifecycle practice by using three simulated help desk tickets to process a second employee through onboarding, a department transfer, and departure.
+This exercise repeats the lifecycle with a second made-up employee, Sarah Mitchell. This time I worked from three simulated help desk tickets, updated her manager and job title during the transfer, and checked her account status and group membership after each change.
 
-Unlike the first exercise, Sarah's practice also included updating her reporting manager and job title during the transfer, tracking each request by ticket number, and verifying the account's status and group membership after each change.
-
-### Scenarios Completed
-
-**Joiner – Ticket 001**
+### Joiner (Exercise 2, Ticket 001)
 - Created a new Active Directory user account.
-- Assigned the user to the appropriate OU and security group.
-- Configured the account to require a password change at first login.
-- Added manager and job title information.
-- Documented account creation in a change log.
-# Sarah Mitchell – Ticket-Based Identity Lifecycle Practice
+- Placed the user in the right OU and security group.
+- Required a password change at first login.
+- Added manager and job title.
+- Recorded the change in a log.
 
 ![Sarah created in Active Directory](01-smitchell-created.png)
 ![Sarah is a member of HR-Team](02-smitchell-member-of-HR.png)
 ![Sarah's manager and organization details](03-smitchell-organization.png)
 
-**Mover – Ticker 002**
-- Transferred an employee from HR to Sales.
-- Updated department, job title, and manager information.
-- Removed old department group membership.
-- Added new department group membership.
-- Verified updated group membership and account status.
+### Mover (Exercise 2, Ticket 002)
+- Moved the employee from HR to Sales.
+- Updated department, job title, and manager.
+- Removed the old group and added the new one.
+- Checked group membership and account status afterward.
 
 ![Sarah moved to the Sales OU](04-smitchell-move-to-sales-ou.png)
 
-**Leaver – Ticket 003**
-- Disabled the employee's Active Directory account.
-- Removed department security group membership.
-- Moved the account into the Disabled Users OU.
-- Updated the account description with departure information.
-- Documented the changes and intended account deletion date.
+### Leaver (Exercise 2, Ticket 003)
+- Disabled the account.
+- Removed department group membership.
+- Moved the account to the Disabled Users OU.
+- Updated the description with departure information and a planned deletion date.
+- Recorded the changes in the log.
 
 ![Sarah's account disabled](05-smitchell-disabled.png)
-![Sarah moved into the Disabled Users group](06-smitchell-in-disabled-group.png)
+![Sarah moved into the Disabled Users OU](06-smitchell-in-disabled-group.png)
 
-### Additional IAM Concepts Practiced
-
-- Organizational Units versus security groups
-- Group-based access management
-- Least privilege
-- Access reviews and recertification
-- Access approval and resource ownership
-- Separation of duties
-- Account lifecycle documentation
-
+### Concepts I worked with
+- Organizational units versus security groups
+- Group-based access
 ### Documentation
 
 - Recorded simulated ticket activity and account changes in an Excel change log.
